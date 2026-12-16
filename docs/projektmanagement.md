@@ -1,40 +1,56 @@
 # SteelCheck – Projektmanagement
 
-Stand: 14.12.2026 · Projektleiter: Muhammet Cakar · Vorgehensmodell: hybrid (klassische Planung + Wochen-Sprints)
+Stand: 16.12.2026 · Projektleiter: Muhammet Cakar · Vorgehensmodell: hybrid (klassische Planung + Wochen-Sprints)
 
-## 1. Projektstrukturplan (statt Kanban)
+## 1. Projektstrukturplan (PSP)
 
+*Objektorientiert gegliedert. Der PSP zeigt, was zu tun ist; die Termine stehen im Meilensteinplan. Status: ✅ erledigt · 🔄 in Arbeit · ⬜ offen*
 
+**SC SteelCheck – Defect Detection**
 
-**SC-1 Daten**
+- **SC-1 Projektmanagement**
+  - SC-1-1 Planung: PSP, Meilensteinplan, Risiken ✅
+  - SC-1-2 Steuerung: PM-Meetings mit Coach und TA 🔄
+    - SC-1-2-1 PM-Meeting 1 vorbereiten und durchführen (Pitch-Folien fertig) 🔄
+    - SC-1-2-2 PM-Meeting 2 vorbereiten und durchführen ⬜
+    - SC-1-2-3 PM-Meeting 3 vorbereiten und durchführen ⬜
+  - SC-1-3 Abschluss: Lessons Learned ⬜
+- **SC-2 Daten**
+  - SC-2-1 Beschaffung und Aufbereitung ✅
+  - SC-2-2 Datenanalyse und Grafiken ✅
+  - SC-2-3 Aufteilung in Trainings- und Testdaten ✅
+- **SC-3 Modell**
+  - SC-3-1 Baseline: Logistische Regression ✅
+  - SC-3-2 Modellvergleich ⬜
+  - SC-3-3 Tuning, Abschlusstest, Modell speichern ⬜
+  - SC-3-4 Fehleranalyse und Kostenbetrachtung ⬜
+- **SC-4 Dashboard**
+  - SC-4-1 Umgebung einrichten: Python, Streamlit 🔄
+  - SC-4-2 Prototyp: Messwerte eingeben → Fehlerart ⬜
+  - SC-4-3 Ausbau und Veröffentlichung ⬜
+- **SC-5 Dokumentation und Präsentation**
+  - SC-5-1 GitHub-Repository und Ordnerstruktur ✅
+  - SC-5-2 README ⬜
+  - SC-5-3 Folien und Sprechtext ⬜
+  - SC-5-4 Präsentation üben ⬜
 
-- [x] SC-1-1 Daten beschaffen und aufbereiten
-- [ ] SC-1-2 Daten analysieren, Grafiken erstellen (Woche 1)
-- [ ] SC-1-3 Trainings- und Testdaten trennen (Woche 1)
+## 2. Meilensteinplan
 
-**SC-2 Modell**
+*Meilensteine sind Ereignisse mit der Dauer 0 und markieren den Abschluss einer Phase.*
 
-- [ ] SC-2-1 Baseline: Logistische Regression (Woche 1)
-- [ ] SC-2-2 Modelle vergleichen und bestes auswählen (Woche 1)
-- [ ] SC-2-3 Bestes Modell tunen, Abschlusstest, speichern (Woche 1)
-- [ ] SC-2-4 Fehleranalyse und Kostenbetrachtung (Woche 2)
+| Nr. | Meilenstein | Termin | Erreicht, wenn … | Status |
+| --- | --- | --- | --- | --- |
+| PS | Projektstart | 14.12.2026 | Repository angelegt | ✅ |
+| M1 | Daten und Baseline fertig | 17.12.2026 (PM-Meeting 1, vorgezogen) | Notebook 1 bei GitHub | ✅ am 15.12. |
+| M2 | Bestes Modell gespeichert | 08.01.2027 (PM-Meeting 2) | Notebook 2 mit Testergebnis bei GitHub | ⬜ |
+| M3 | Zwischenpräsentation | 11.01.2027 | Dashboard-Prototyp läuft | ⬜ |
+| M4 | Endprodukt fertig | 15.01.2027 (PM-Meeting 3) | Dashboard und Folienentwurf fertig | ⬜ |
+| M5 | Generalprobe | 19.01.2027 | Präsentation zu ca. 98 % fertig | ⬜ |
+| PE | Projektende | 22.01.2027 | Abschlusspräsentation gehalten | ⬜ |
 
-**SC-3 Dashboard**
+## 3. Risikotabelle und Risikomatrix
 
-- [ ] SC-3-1 Streamlit installieren und testen (sofort)
-- [ ] SC-3-2 Prototyp: Messwerte eingeben → Fehlerart (Woche 1)
-- [ ] SC-3-3 Ausbau und online stellen (Woche 3)
-
-**SC-4 GitHub und Präsentation**
-
-- [ ] SC-4-1 GitHub-Repository und README (Woche 1)
-- [ ] SC-4-2 Zwischenpräsentation 11.01.2027
-- [ ] SC-4-3 Folien und Fragen üben (Woche 4)
-- [ ] SC-4-4 Generalprobe 19.01. und Abschlusspräsentation 22.01.2027
-
-## 2. Risikotabelle und Risikomatrix
-
-Bewertung qualitativ: gering / eher gering / eher hoch / hoch*
+*Bewertung nach Eintrittswahrscheinlichkeit und Auswirkung: gering · eher gering · eher hoch · hoch*
 
 | Nr. | Risiko | Ursache | Eintrittswahrscheinlichkeit | Auswirkung | Maßnahme |
 | --- | --- | --- | --- | --- | --- |
