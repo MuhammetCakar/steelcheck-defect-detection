@@ -2,7 +2,7 @@
 
 Stand: 16.12.2026 · Projektleiter: Muhammet Cakar · Vorgehensmodell: hybrid (klassische Planung + Wochen-Sprints)
 
-## 1. Projektstrukturplan (PSP)
+## 1. Projektstrukturplan (PSP) #kann ich noch anders strukturieren...evtl. visuelle Darstellung wäre auch nicht verkehrt
 
 *Objektorientiert gegliedert. Der PSP zeigt, was zu tun ist; die Termine stehen im Meilensteinplan. Status: ✅ erledigt · 🔄 in Arbeit · ⬜ offen*
 
